@@ -4,7 +4,7 @@ Ce système permet de simuler les nœuds des élémements HTML.
 
 Comment utiliser le builder ?
 Comment mettre en place la structure d'un élément d'interface ainsi que de l'intégrer dans la globalité.
-<code>
+
 new UI([<br>
 type:"div",<br>
   prop:{id:"div-test"},<br>
@@ -55,6 +55,6 @@ thorium.GUI([<br>
 ])<br>
 .buildIn(thorium.conf.id) // si la configuration de thorium est respectée<br>
 .buildIn(document.body) // pour générer ou l'on veux , par exemple ici dans le body.<br>
-</code>
+
 Ici , on définis l'interface générale , elle ne peut être définie qu'une seule fois.
 Le code ci dessus produira un boutton dans le body ou la racine de l'app si conf est respectée.
