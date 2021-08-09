@@ -6,7 +6,7 @@ Comment utiliser le builder ?
 Comment mettre en place la structure d'un élément d'interface ainsi que de l'intégrer dans la globalité.
 
 new UI([<br>
-  type:"div",<br>
+\ntype:"div",<br>
   prop:{id:"div-test"},<br>
   proto : {<br>
     onInitialise : function(){<br>
